@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm Lauren Varty
 
-<!--
-**laurenvarty/laurenvarty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third year pursuing an Integrated Masters in Physics at the University of Exeter, and have plans to go into the financial world, 
+specialising in quantitative finance, where maths, code and making decisions using data intersect.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently exploring summer 2027 opportunities in quantitative trading, research and development, and would welcome the opportunity 
+to connect with and learn from people working in these areas.
+
+
+### 🛠️ Languages and Tools
+...................................................................................👩‍💻Python, C
+
+### 🌐 Connect with me
+...................................................................................📧 lvarty02@outlook.com
+
+...................................................................................🔗 www.linkedin.com/in/laurenvarty
