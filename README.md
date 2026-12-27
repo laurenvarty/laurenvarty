@@ -15,3 +15,9 @@ to connect with and learn from people working in these areas.
 ...................................................................................📧 lvarty02@outlook.com
 
 ...................................................................................🔗 www.linkedin.com/in/laurenvarty
+### ⌨️ My Projects
+...................................................................................🐍 Python Projects
+- [AI Research assistant](https://github.com/laurenvarty/AI_research_assistant)
+- [Mastermind game](https://github.com/laurenvarty/mastermind-game)
+...................................................................................©️ C Projects
+- [Population modelling](https://github.com/laurenvarty/c-final-assignment)
